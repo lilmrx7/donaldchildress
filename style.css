@@ -121,7 +121,10 @@ section {
     margin: auto;
     padding: 50px 20px;
 }
-
+sup {
+    font-size: 0.6em;
+    vertical-align: super;
+}
 /* Footer */
 
 footer {
