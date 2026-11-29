@@ -133,6 +133,15 @@ sup {
     font-size: 0.6em;
     vertical-align: super;
 }
+ul {
+    margin-left: 30px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
 /* Footer */
 
 footer {
