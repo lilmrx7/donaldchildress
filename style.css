@@ -83,7 +83,23 @@ nav a:hover {
     padding: 12px 24px;
     border-radius: 6px;
 }
+.services-header {
+    text-align: center;
+    padding: 40px 20px 60px;
+}
 
+.services-header h1 {
+    font-size: 3rem;
+    color: #0f172a;
+    margin-bottom: 20px;
+}
+
+.services-header p {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    color: #475569;
+}
 /* Standard Pages */
 
 .page-header {
