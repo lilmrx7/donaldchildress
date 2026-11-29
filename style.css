@@ -134,9 +134,10 @@ sup {
     vertical-align: super;
 }
 ul {
-    margin-left: 30px;
-    margin-top: 10px;
-    margin-bottom: 25px;
+    list-style-type: disc;
+    margin-left: 40px;
+    margin-top: 15px;
+    margin-bottom: 20px;
 }
 
 li {
@@ -144,17 +145,18 @@ li {
 }
 details {
     background: white;
-    margin-bottom: 15px;
-    padding: 15px;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
 }
 
 summary {
-    font-size: 1.5rem;
-    font-weight: bold;
+    font-size: 2rem;
+    font-weight: 700;
     cursor: pointer;
-    color: #0f172a;
+    color: #1f2937;
+    margin-bottom: 10px;
 }
 
 details p {
@@ -168,6 +170,12 @@ details ul {
 
 details li {
     margin-bottom: 8px;
+}
+li::marker {
+    color: #38bdf8;
+}
+details[open] {
+    border-left: 5px solid #38bdf8;
 }
 /* Footer */
 
