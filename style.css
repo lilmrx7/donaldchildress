@@ -463,3 +463,17 @@ main + footer { margin-top: 0; }
 }
 .contact-link:hover { color: #0284c7; }
 .contact-card .small { font-size: .95rem; color: #64748b; margin-bottom: 0; }
+
+/* Compact service boxes */
+.services-grid { gap: 14px; }
+.services-grid details { padding: 8px 16px; }
+.services-grid summary {
+    font-size: 1.25rem;
+    line-height: 1.2;
+    padding: 6px 0;
+}
+.services-grid details[open] { padding-bottom: 14px; }
+.services-grid details p,
+.services-grid details ul { margin-top: 8px; }
+.services-grid details ul { margin-bottom: 8px; }
+.services-grid details li { margin-bottom: 4px; }
