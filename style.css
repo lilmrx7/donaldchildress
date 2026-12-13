@@ -49,7 +49,8 @@ nav {
 nav h1 {
     font-size: clamp(1.5rem, 4vw, 2rem);
 }
-nav h1 a { font-weight: 700; }
+nav h1 a { font-weight: 700; display: block; }
+nav h1 img { display: block; height: 46px; width: auto; }
 nav h2 { color: white; }
 
 nav ul {
@@ -127,16 +128,16 @@ nav a.nav-cta:hover { background: white; color: #0f172a; }
 
 .btn {
     display: inline-block;
-    background: #38bdf8;
+    background: #f59e0b;
     color: #0f172a;
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
     padding: 12px 24px;
     border-radius: 6px;
-    border: 2px solid #38bdf8;
+    border: 2px solid #f59e0b;
     transition: background .15s, border-color .15s;
 }
-.btn:hover { background: white; border-color: white; }
+.btn:hover { background: #fbbf24; border-color: #fbbf24; }
 
 .btn-ghost {
     background: transparent;
@@ -228,7 +229,7 @@ nav a.nav-cta:hover { background: white; color: #0f172a; }
     top: 15px;
     width: 8px;
     height: 14px;
-    border: solid #0ea5e9;
+    border: solid #0369a1;
     border-width: 0 3px 3px 0;
     transform: translateY(-4px) rotate(45deg);
 }
@@ -324,7 +325,7 @@ ul {
 
 li { margin-bottom: 8px; }
 
-li::marker { color: #38bdf8; }
+li::marker { color: #0369a1; }
 
 details {
     background: #ffffff;
@@ -461,7 +462,7 @@ main + footer { margin-top: 0; }
     color: #0f172a;
     word-break: break-word;
 }
-.contact-link:hover { color: #0284c7; }
+.contact-link:hover { color: #0369a1; text-decoration: underline; }
 .contact-card .small { font-size: .95rem; color: #64748b; margin-bottom: 0; }
 
 /* Compact service boxes */
