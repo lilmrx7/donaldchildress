@@ -400,3 +400,106 @@ main + footer { margin-top: 0; }
     .gallery-card, .btn { transition: none; }
     .gallery-card:hover { transform: none; }
 }
+
+/* Contact page */
+.contact-grid {
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+.contact-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 10px;
+    border-top: 5px solid #d1d5db;
+    box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+.contact-featured { border-top-color: #38bdf8; }
+
+.contact-card h2 {
+    font-size: 1.4rem;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+.contact-card h3 { margin-top: 20px; color: #0f172a; }
+
+.contact-card p { margin-bottom: 14px; }
+
+.contact-card .btn { word-break: break-word; }
+
+@media (max-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr; }
+}
+
+/* About page */
+.about-container { padding-top: 60px; padding-bottom: 40px; }
+
+.about-text p { margin-bottom: 16px; max-width: 60ch; }
+
+.why-shift {
+    max-width: 760px;
+    padding-top: 30px;
+    padding-bottom: 70px;
+}
+.why-shift h2 { color: #0f172a; margin-bottom: 20px; }
+.why-shift p { margin-bottom: 16px; font-size: 1.15rem; }
+
+@media (max-width: 768px) {
+    .about-container { flex-direction: column; align-items: flex-start; gap: 24px; }
+    .about-image img { width: 100%; max-width: 350px; }
+}
+
+/* Industries page */
+.industry-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+.industry-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 10px;
+    border-top: 5px solid #38bdf8;
+    box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+.industry-card h2 {
+    font-size: 1.5rem;
+    color: #0f172a;
+}
+
+/* Services page */
+.services-list { padding-top: 0; padding-bottom: 60px; }
+
+.services-grid { align-items: start; margin-top: 0; }
+
+.services-grid details { margin-bottom: 0; }
+
+.services-grid summary {
+    font-size: 1.4rem;
+    line-height: 1.3;
+}
+
+.services-grid details ul { columns: 1; }
+
+@media (min-width: 769px) {
+    .services-grid details:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+.contact-link {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #0f172a;
+    word-break: break-word;
+}
+.contact-link:hover { color: #0284c7; }
+.contact-card .small { font-size: .95rem; color: #64748b; margin-bottom: 0; }
