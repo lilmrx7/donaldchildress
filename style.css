@@ -85,41 +85,59 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
 }
 
 /* Homepage hero */
-.hero {
-  max-width: none;
-  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
-  color: white;
-  text-align: center;
-  padding: 110px 30px;
-}
-.hero h1 {
-  font-size: clamp(2.2rem, 6vw, 3.4rem);
-  line-height: 1.1;
-  max-width: 18ch;
-  margin: 0 auto 20px;
-}
-.hero p {
-  max-width: 700px;
-  margin: 0 auto 30px;
-  font-size: 1.2rem;
-  color: #cbd5e1;
-}
-.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-.btn {
-  display: inline-block;
-  background: var(--amber);
-  color: var(--navy);
-  font-weight: 700;
-  text-decoration: none;
-  text-align: center;
-  padding: 12px 24px;
-  border-radius: 6px;
-  border: 2px solid var(--amber);
-  transition: background .15s, border-color .15s;
-}
-.btn:hover { background: var(--amber-hover); border-color: var(--amber-hover); }
-.btn-ghost { background: transparent; color: white; border-color: #94a3b8; }
-.btn-ghost:hover { background: transparent; border-color: white; }
+<section class="hero">
+
+  <!-- Background Video -->
+  <video
+    class="hero-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="metadata"
+    aria-hidden="true"
+  >
+    <source
+      src="images/12716-241674181_medium.mp4"
+      type="video/mp4"
+    >
+  </video>
+
+  <!-- Dark Overlay -->
+  <div class="hero-overlay"></div>
+
+  <!-- Hero Content -->
+  <div class="hero-content">
+
+    <h1>Your IT keeps working after you clock out.</h1>
+
+    <p>
+      3rd Shift Technologies runs the security,
+      backups and updates behind your business,
+      so your team can focus on customers and growth.
+      One fixed monthly fee.
+    </p>
+
+    <div class="actions">
+
+      <a
+        class="btn"
+        href="https://bookings.cloud.microsoft/bookwithme/user/9ed8a84786c44e5198fca9e7e677dbb7@3rdshifttech.com/meetingtype/yTk8j7i48EKvfiEHPtL-oA2?anonymous&ismsaljsauthenabled&ep=mCardFromTile"
+        target="_blank"
+        rel="noopener"
+      >
+        Book your free security assessment
+      </a>
+
+      <a class="btn btn-ghost" href="services.html">
+        See our services
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
 
 /* Homepage service cards */
 .image-gallery {
