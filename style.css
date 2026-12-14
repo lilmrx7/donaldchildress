@@ -87,7 +87,68 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
 /* =========================================
    HOMEPAGE HERO BACKGROUND VIDEO
 ========================================= */
+/* Homepage hero */
 
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    max-width: none;
+    min-height: 470px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--navy);
+    text-align: center;
+    padding: 0;
+}
+
+/* Background video */
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Dark overlay */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(15, 23, 42, 0.75);
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Hero text and buttons */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+    padding: 65px 24px;
+
+    color: white;
+}
 
 
 /* Heading */
@@ -349,7 +410,10 @@ footer a { color: var(--cyan); }
   nav { flex-direction: column; gap: 16px; padding: 16px; }
   nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 12px 20px; margin: 0; }
   nav a { font-size: .95rem; }
-  .hero { padding: 70px 20px; }
+  .hero {
+    padding: 0;
+    min-height: 500px;
+}
   .content.split { grid-template-columns: 1fr; gap: 24px; }
   .services-grid, .contact-grid { grid-template-columns: 1fr; }
   .about-container { flex-direction: column; align-items: flex-start; gap: 24px; }
