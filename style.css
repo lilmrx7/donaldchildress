@@ -423,3 +423,24 @@ footer a { color: var(--cyan); }
   .gallery-card, .btn { transition: none; }
   .gallery-card:hover { transform: none; }
 }
+/* =========================================
+   FIX ABOUT PAGE THREE PRIORITIES
+========================================= */
+
+.about-experience .checklist li {
+    color: #ffffff;
+    text-align: left;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    padding: 12px 10px 12px 35px;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+}
+
+.about-experience .checklist li strong {
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.about-experience .checklist li::before {
+    border-color: #38bdf8;
+}
