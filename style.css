@@ -312,7 +312,7 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
 .cta-band p { max-width: 600px; margin: 0 auto 24px; color: #cbd5e1; }
 
 /* Other page headings */
-.services-header { text-align: center; padding: 40px 20px 60px; }
+.services-header { text-align: center; padding: 30px 20px 10px; }
 .services-header h1 { font-size: 2rem; color: var(--navy); margin-bottom: 20px; }
 .services-header p { max-width: 900px; margin: 0 auto; font-size: 1.2rem; color: var(--muted); }
 .page-header { max-width: none; background: var(--navy); color: white; text-align: center; padding: 70px 20px; }
@@ -337,7 +337,13 @@ summary { font-size: 2rem; font-weight: 700; color: var(--navy); cursor: pointer
 details p { margin-top: 15px; }
 details ul { margin: 15px 0 0 30px; }
 details li { margin-bottom: 8px; }
-.services-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 30px; }
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 10px;
+    padding-top: 0;
+}
 .services-grid details { padding: 8px 16px; }
 .services-grid summary { font-size: 1.25rem; line-height: 1.2; padding: 6px 0; }
 .services-grid details[open] { padding-bottom: 14px; }
