@@ -370,31 +370,164 @@ details li { margin-bottom: 8px; }
 .why-shift h2 { color: var(--navy); margin-bottom: 20px; }
 .why-shift p { margin-bottom: 16px; font-size: 1.15rem; }
 
-/* Contact page */
-.contact-grid {
-  max-width: 1000px;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
-  padding-top: 50px;
-  padding-bottom: 60px;
-}
-.contact-card {
-  background: white;
-  padding: 28px;
-  border-radius: 10px;
-  border-top: 5px solid #d1d5db;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, .08);
-}
-.contact-featured { border-top-color: var(--cyan); }
-.contact-card h2 { font-size: 1.4rem; color: var(--navy); margin-bottom: 12px; }
-.contact-card h3 { margin-top: 20px; color: var(--navy); }
-.contact-card p { margin-bottom: 14px; }
-.contact-card .btn { overflow-wrap: anywhere; }
-.contact-card .small { font-size: .95rem; color: #64748b; margin-bottom: 0; }
-.contact-link { font-size: 1.2rem; font-weight: 600; color: var(--navy); overflow-wrap: anywhere; }
-.contact-link:hover { color: var(--cyan-dark); text-decoration: underline; }
+/* =========================================
+   CONTACT PAGE
+========================================= */
 
+.contact-grid {
+    width: 100%;
+    max-width: 1100px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: stretch;
+    gap: 25px;
+
+    margin: 0 auto;
+    padding: 50px 20px 70px;
+}
+
+/* Contact cards */
+
+.contact-card {
+    min-width: 0;
+
+    background: #ffffff;
+    color: var(--text);
+
+    padding: 30px;
+    border-radius: 10px;
+
+    border-top: 5px solid #d1d5db;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Featured assessment card */
+
+.contact-featured {
+    border-top-color: var(--cyan);
+}
+
+/* Card headings */
+
+.contact-card h2 {
+    color: var(--navy);
+
+    font-size: 1.5rem;
+    line-height: 1.3;
+
+    margin-bottom: 20px;
+}
+
+.contact-card h3 {
+    color: var(--navy);
+
+    font-size: 1.1rem;
+
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+/* Paragraphs */
+
+.contact-card p {
+    color: var(--muted);
+
+    font-size: 1rem;
+    line-height: 1.7;
+
+    margin-bottom: 18px;
+}
+
+/* Assessment button */
+
+.contact-card .btn {
+    display: inline-block;
+
+    background: var(--amber);
+    color: var(--navy);
+
+    padding: 14px 24px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+    text-align: center;
+    font-weight: 700;
+
+    margin-top: 8px;
+    margin-bottom: 18px;
+}
+
+.contact-card .btn:hover {
+    background: var(--amber-hover);
+}
+
+/* Small explanatory text */
+
+.contact-card .small {
+    color: #64748b;
+    font-size: 0.9rem;
+
+    margin-bottom: 0;
+}
+
+/* Phone and email links */
+
+.contact-link {
+    display: inline-block;
+
+    color: var(--cyan-dark);
+
+    font-size: 1.15rem;
+    font-weight: 600;
+
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-link:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+        padding: 30px 20px 50px;
+    }
+
+    .contact-card {
+        padding: 25px;
+    }
+
+    .contact-card h2 {
+        font-size: 1.35rem;
+    }
+
+}
+
+/* Small phones */
+
+@media (max-width: 420px) {
+
+    .contact-card {
+        padding: 20px;
+    }
+
+    .contact-card .btn {
+        display: block;
+        width: 100%;
+    }
+
+}
 /* Footer */
 footer { background: var(--navy); color: white; text-align: center; padding: 25px; margin-top: 40px; }
 main + footer { margin-top: 0; }
