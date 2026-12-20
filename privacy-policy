@@ -1,1 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Policy | 3rd Shift Technologies</title>
+
+    <meta name="description"
+          content="Learn how 3rd Shift Technologies handles personal information, website inquiries, appointment bookings, and IT security assessment requests.">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="images/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="3rd Shift Technologies">
+    <meta property="og:title" content="Privacy Policy | 3rd Shift Technologies">
+    <meta property="og:description"
+          content="Our commitment to responsible information handling and customer privacy.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- NAVIGATION -->
+
+<header>
+    <nav aria-label="Main">
+
+        <a href="index.html">
+            <img
+                src="images/logo-header.svg"
+                alt="3rd Shift Technologies"
+                width="277"
+                height="46">
+        </a>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+                <a href="contact.html" class="nav-cta">Contact</a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+<main id="main">
+
+<!-- PAGE HEADER -->
+
+<div class="page-header">
+
+    <h1>Privacy Policy</h1>
+
+    <p>
+        Your privacy matters to 3rd Shift Technologies.
+    </p>
+
+</div>
+
+<!-- PRIVACY POLICY -->
+
+<section class="content" aria-label="Privacy Policy">
+
+    <p>
+        <strong>Effective Date:</strong> December 19, 2026
+    </p>
+
+    <p>
+        3rd Shift Technologies is a managed IT services and
+        cybersecurity provider based in Powell, Tennessee,
+        serving Knoxville and surrounding communities.
+    </p>
+
+    <p>
+        We respect your privacy and are committed to handling
+        personal and business information responsibly.
+        This Privacy Policy explains how information is
+        collected, used, disclosed, and protected when
+        you interact with our website or request our services.
+    </p>
+
+    <h2 class="section-title">1. Information We Collect</h2>
+
+    <p>
+        Depending on how you interact with our business,
+        we may collect the following information:
+    </p>
+
+    <ul>
+        <li>Your name and business name</li>
+        <li>Email address and telephone number</li>
+        <li>Business contact information</li>
+        <li>Information provided through email or telephone inquiries</li>
+        <li>Appointment scheduling information</li>
+        <li>Details about requested IT or cybersecurity services</li>
+        <li>Technical information needed to provide agreed services</li>
+    </ul>
+
+    <p>
+        Website hosting and third-party service providers may
+        also process technical information such as IP addresses,
+        browser information, and access logs to operate and
+        secure their services.
+    </p>
+
+    <h2 class="section-title">2. How We Use Information</h2>
+
+    <p>
+        Information collected by 3rd Shift Technologies
+        may be used to:
+    </p>
+
+    <ul>
+        <li>Respond to customer inquiries</li>
+        <li>Schedule consultations and security assessments</li>
+        <li>Provide managed IT and cybersecurity services</li>
+        <li>Communicate regarding requested services</li>
+        <li>Maintain business and service records</li>
+        <li>Protect our systems and prevent unauthorized activity</li>
+        <li>Meet applicable legal and contractual obligations</li>
+    </ul>
+
+    <h2 class="section-title">3. Microsoft 365 Security Assessments</h2>
+
+    <p>
+        3rd Shift Technologies offers Microsoft 365
+        security assessments to help businesses identify
+        potential security configuration weaknesses.
+    </p>
+
+    <p>
+        Before beginning an assessment, we discuss the
+        scope of the review and any access permissions
+        required to perform the agreed services.
+    </p>
+
+    <p>
+        Our approach is to request only the access
+        reasonably necessary for the assessment.
+    </p>
+
+    <p>
+        Information obtained during an assessment may
+        be used to document findings, explain potential
+        risks, and recommend appropriate improvements.
+    </p>
+
+    <p>
+        Customers should not send passwords, recovery
+        codes, or other sensitive credentials through
+        ordinary email.
+    </p>
+
+    <h2 class="section-title">4. Appointment Scheduling</h2>
+
+    <p>
+        Our website uses Microsoft Bookings to allow
+        customers to schedule consultations and
+        security assessments.
+    </p>
+
+    <p>
+        When scheduling an appointment, Microsoft Bookings
+        may collect information such as your name,
+        email address, telephone number, and appointment
+        details.
+    </p>
+
+    <p>
+        Information submitted through Microsoft Bookings
+        is also subject to Microsoft's applicable
+        privacy practices.
+    </p>
+
+    <h2 class="section-title">5. Information Sharing</h2>
+
+    <p>
+        We may share information with service providers
+        when reasonably necessary to operate our business
+        or 
