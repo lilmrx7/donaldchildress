@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512.0 512" role="img" aria-label="3rd Shift Technologies"><title>3rd Shift Technologies</title><rect width="512" height="512" rx="96" fill="#0f172a"/><g transform="translate(-0.65,39.95) scale(2.9)"><path d="M46 30 H108.083 A24 24 0 0 0 132 56 V116 A22 22 0 0 1 110 138 H46 A22 22 0 0 1 24 116 V52 A22 22 0 0 1 46 30 Z" fill="#1e293b"/><path d="M108.083 30 H46 A22 22 0 0 0 24 52 V116 A22 22 0 0 0 46 138 H110 A22 22 0 0 0 132 116 V56" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 52 L106 84 H92 V116 H64 V84 H50 Z" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/><path d="M130.622 16.059 A16 16 0 1 0 147.542 35.799 A13 13 0 1 1 130.622 16.059 Z" fill="#fbbf24"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>3rd Shift Technologies</title>
+<rect x="6" y="6" width="244" height="244" rx="48" fill="#080E29" stroke="#00D5ED" stroke-width="12"/>
+<text x="34" y="68" fill="#00D5ED" font-family="Arial,sans-serif" font-size="49" font-weight="bold">3</text>
+<text x="66" y="45" fill="#00D5ED" font-family="Arial,sans-serif" font-size="19" font-weight="bold">rd</text>
+<path d="M128 57 L191 129 Q196 136 187 136 H159 V202 H97 V136 H69 Q60 136 65 129 Z" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#FFFFFF">
+<path d="M213 29 L218 42 L232 43 L221 52 L225 66 L213 58 L201 66 L205 52 L194 43 L208 42 Z"/>
+<path d="M185 62 L189 71 L199 72 L191 78 L194 88 L185 82 L176 88 L179 78 L171 72 L181 71 Z"/>
+<path d="M218 68 L221 75 L229 76 L223 81 L225 89 L218 84 L211 89 L213 81 L207 76 L215 75 Z"/>
+<path d="M177 44 L179 49 L184 49 L180 53 L181 58 L177 55 L173 58 L174 53 L170 49 L175 49 Z"/>
+</g></svg>
