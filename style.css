@@ -294,6 +294,8 @@ details li { margin-bottom: 8px; }
   gap: 14px;
   margin-top: 10px;
   padding-top: 0;
+  /* Keep collapsed cards at their natural height */
+  align-items: start;
 }
 .services-grid details { padding: 8px 16px; }
 .services-grid summary { font-size: 1.25rem; line-height: 1.2; padding: 6px 0; }
