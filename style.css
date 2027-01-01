@@ -573,6 +573,60 @@ footer a { color: var(--cyan); }
     color: #38bdf8;
     font-weight: 700;
 }
+/*Partners*/
+/* Technology Partners */
+
+.partners-section {
+    text-align: center;
+}
+
+.partners-intro {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.partner-card {
+    background: #1e293b;
+    border: 1px solid #38bdf8;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: left;
+    color: #ffffff;
+}
+
+.partner-card h3 {
+    color: #38bdf8;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.partner-card p {
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+.partners-closing {
+    font-size: 1.15rem;
+    margin-top: 2rem;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .partners-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .partner-card {
+        padding: 1.5rem;
+    }
+}
 
 .about-experience .checklist li::before {
     border-color: #38bdf8;
