@@ -631,3 +631,17 @@ footer a { color: var(--cyan); }
 .about-experience .checklist li::before {
     border-color: #38bdf8;
 }
+/* Reduce spacing above Technology Partners */
+.partners-section {
+    padding-top: 30px;
+    margin-top: 0;
+}
+
+.partners-section .section-title {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.partners-intro {
+    margin-top: 0;
+}
