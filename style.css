@@ -1,4 +1,13 @@
-/* 3RD SHIFT TECHNOLOGIES | Website stylesheet */
+/* ============================================================
+   3RD SHIFT TECHNOLOGIES | MAIN STYLESHEET
+   Organized by page/component. Replace the old style.css with
+   this file after making a backup. Do not append to the old CSS.
+   Sections: 01 Tokens, 02 Base, 03 Navigation, 04 Shared,
+   05 Hero, 06 Homepage, 07 Partners, 08 Services, 09 About,
+   10 Contact, 11 Footer, 12 Responsive & accessibility.
+   ============================================================ */
+
+/* 01 | DESIGN TOKENS */
 :root {
   --navy: #0f172a;
   --navy-light: #1e293b;
@@ -12,7 +21,7 @@
   --border: #e2e8f0;
 }
 
-/* Reset and accessibility */
+/* 02 | RESET, BASE & ACCESSIBILITY */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -35,7 +44,7 @@ a { overflow-wrap: anywhere; }
 }
 .skip:focus { left: 0; }
 
-/* Header and navigation */
+/* 03 | HEADER & NAVIGATION */
 header {
   background: var(--navy);
   color: white;
@@ -75,7 +84,7 @@ nav a.nav-cta {
 nav a.nav-cta:hover { background: white; color: var(--navy); }
 header :focus-visible { outline-color: var(--amber); }
 
-/* Shared section layout */
+/* 04 | SHARED SECTIONS, BUTTONS & LISTS */
 section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
 .section-title {
   font-size: clamp(1.7rem, 4vw, 2.2rem);
@@ -83,157 +92,80 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
   margin-bottom: 24px;
   line-height: 1.2;
 }
-
-/* =========================================
-   HOMEPAGE HERO BACKGROUND VIDEO
-========================================= */
-
-.hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-
-    max-width: none;
-    min-height: 470px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background: var(--navy);
-    text-align: center;
-    padding: 0;
-}
-
-/* Background video */
-
-.hero-video {
-    position: absolute;
-    inset: 0;
-
-    width: 100%;
-    height: 100%;
-
-    object-fit: cover;
-    z-index: -2;
-    pointer-events: none;
-}
-
-/* Dark transparent overlay */
-
-.hero-overlay {
-    position: absolute;
-    inset: 0;
-
-    background: rgba(15, 23, 42, 0.75);
-
-    z-index: -1;
-    pointer-events: none;
-}
-
-/* Hero content */
-
-.hero-content {
-    position: relative;
-    z-index: 1;
-
-    width: 100%;
-    max-width: 900px;
-
-    margin: 0 auto;
-    padding: 65px 24px;
-
-    color: white;
-}
-
-/* Heading */
-
-.hero h1 {
-    color: white;
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
-    line-height: 1.1;
-
-    max-width: 750px;
-    margin: 0 auto 24px;
-}
-
-/* Description */
-
-.hero p {
-    color: white;
-    font-size: 1.15rem;
-
-    max-width: 700px;
-    margin: 0 auto 32px;
-
-    line-height: 1.7;
-}
-
-/* Buttons */
-
-.actions {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
 .btn {
-    display: inline-block;
-    padding: 14px 26px;
+  display: inline-block;
+  padding: 14px 26px;
+  background: var(--amber);
+  color: var(--navy);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background .2s;
+}
+.btn:hover { background: var(--amber-hover); }
+.btn-ghost { background: transparent; color: white; border: 2px solid #94a3b8; }
+.btn-ghost:hover { background: rgba(255,255,255,.12); color: white; }
+.actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; }
+sup { font-size: .6em; vertical-align: super; }
+ul { list-style-type: disc; margin: 15px 0 20px 40px; }
+li { margin-bottom: 8px; }
+li::marker { color: var(--cyan-dark); }
 
-    background: var(--amber);
-    color: var(--navy);
-
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 700;
-
-    transition: background 0.2s;
+/* 05 | HOMEPAGE HERO & BACKGROUND VIDEO */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  max-width: none;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  text-align: center;
+  padding: 0;
+}
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  pointer-events: none;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, .75);
+  z-index: -1;
+  pointer-events: none;
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 65px 24px;
+  color: white;
+}
+.hero h1 {
+  color: white;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  max-width: 750px;
+  margin: 0 auto 24px;
+}
+.hero p {
+  color: white;
+  font-size: 1.15rem;
+  max-width: 700px;
+  margin: 0 auto 32px;
+  line-height: 1.7;
 }
 
-.btn:hover {
-    background: var(--amber-hover);
-}
-
-.btn-ghost {
-    background: transparent;
-    color: white;
-    border: 2px solid #94a3b8;
-}
-
-.btn-ghost:hover {
-    background: rgba(255,255,255,0.12);
-    color: white;
-}
-
-/* Mobile */
-
-@media (max-width: 768px) {
-    .hero {
-        min-height: 500px;
-        padding: 0;
-    }
-
-    .hero-content {
-        padding: 60px 20px;
-    }
-
-    .hero-overlay {
-        background: rgba(15, 23, 42, 0.82);
-    }
-}
-
-/* Reduced motion */
-
-@media (prefers-reduced-motion: reduce) {
-    .hero-video {
-        display: none;
-    }
-}
-
-/* Homepage service cards */
+/* 06 | HOMEPAGE SERVICE CARDS & CONTENT */
 .image-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
@@ -247,7 +179,7 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
   text-decoration: none;
   color: var(--muted);
   border-top: 5px solid var(--cyan);
-  box-shadow: 0 3px 10px rgba(0, 0, 0, .08);
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
   transition: transform .15s, box-shadow .15s;
 }
 .gallery-card:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,.12); }
@@ -259,9 +191,8 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
   background: var(--navy-light);
 }
 .gallery-card h3 { color: var(--navy); font-size: 1.25rem; line-height: 1.25; margin: 16px 20px 6px; }
-.gallery-card p { margin: 0 20px 20px; font-size: 1rem; }
-
-/* Homepage content */
+/* Explicit dark text on white cards; fixes washed-out descriptions. */
+.gallery-card p { color: #334155; margin: 0 20px 20px; font-size: 1rem; }
 .content { max-width: 900px; margin: 0 auto; padding: 50px 20px; }
 .content p + p { margin-top: 16px; }
 .content.split {
@@ -273,11 +204,8 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
 }
 .content.split > * { min-width: 0; }
 .content.split .display_Img {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  width: 100%; max-width: none; margin: 0;
+  aspect-ratio: 4 / 3; object-fit: cover;
   background: var(--navy-light);
 }
 .display_Img { width: 100%; max-width: 800px; height: auto; border-radius: 10px; display: block; margin: 20px auto; }
@@ -293,14 +221,16 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
 .checklist li::before {
   content: "";
   position: absolute;
-  left: 4px;
-  top: 15px;
-  width: 8px;
-  height: 14px;
+  left: 4px; top: 15px;
+  width: 8px; height: 14px;
   border: solid var(--cyan-dark);
   border-width: 0 3px 3px 0;
   transform: translateY(-4px) rotate(45deg);
 }
+/* Homepage 'What you get' sits on a dark background. */
+.content.split .checklist li { color: #fff; border-bottom-color: rgba(255,255,255,.4); }
+.content.split .section-title { color: #fff; }
+.content.split .checklist li::before { border-color: var(--cyan); }
 .cta-band {
   max-width: none;
   background: var(--navy);
@@ -311,26 +241,47 @@ section { max-width: 1200px; margin: 0 auto; padding: 50px 20px; }
 .cta-band h2 { font-size: clamp(1.7rem, 4vw, 2.2rem); margin-bottom: 10px; }
 .cta-band p { max-width: 600px; margin: 0 auto 24px; color: #cbd5e1; }
 
-/* Other page headings */
+/* 07 | TECHNOLOGY PARTNERS - COMPACT SECTION */
+.partners-section {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 40px;
+  margin-top: 0;
+}
+.partners-section .section-title { margin: 0 0 12px; }
+.partners-intro { font-size: 1.25rem; margin: 0 0 1rem; }
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+.partner-card {
+  background: var(--navy-light);
+  border: 1px solid var(--cyan);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: left;
+  color: #fff;
+}
+.partner-card h3 { color: var(--cyan); margin: 0 0 1rem; }
+.partner-card p { color: #e2e8f0; line-height: 1.7; }
+.partners-closing { font-size: 1.15rem; margin-top: 2rem; }
+
+/* 08 | SERVICES PAGE */
 .services-header { text-align: center; padding: 30px 20px 10px; }
 .services-header h1 { font-size: 2rem; color: var(--navy); margin-bottom: 20px; }
 .services-header p { max-width: 900px; margin: 0 auto; font-size: 1.2rem; color: var(--muted); }
 .page-header { max-width: none; background: var(--navy); color: white; text-align: center; padding: 70px 20px; }
 .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); }
 .page-header p { margin-top: 15px; font-size: 1.2rem; }
-
-/* Services page */
-sup { font-size: .6em; vertical-align: super; }
-ul { list-style-type: disc; margin: 15px 0 20px 40px; }
-li { margin-bottom: 8px; }
-li::marker { color: var(--cyan-dark); }
 details {
   background: white;
   margin-bottom: 20px;
   padding: 20px;
   border-left: 6px solid #d1d5db;
   border-radius: 8px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, .08);
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
 }
 details[open] { border-left-color: var(--cyan); }
 summary { font-size: 2rem; font-weight: 700; color: var(--navy); cursor: pointer; }
@@ -338,11 +289,11 @@ details p { margin-top: 15px; }
 details ul { margin: 15px 0 0 30px; }
 details li { margin-bottom: 8px; }
 .services-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-    margin-top: 10px;
-    padding-top: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 10px;
+  padding-top: 0;
 }
 .services-grid details { padding: 8px 16px; }
 .services-grid summary { font-size: 1.25rem; line-height: 1.2; padding: 6px 0; }
@@ -351,7 +302,7 @@ details li { margin-bottom: 8px; }
 .services-grid details ul { margin-bottom: 8px; }
 .services-grid details li { margin-bottom: 4px; }
 
-/* About page */
+/* 09 | ABOUT PAGE */
 .about-container {
   display: flex;
   gap: 40px;
@@ -369,180 +320,87 @@ details li { margin-bottom: 8px; }
 .why-shift { max-width: 760px; padding-top: 30px; padding-bottom: 70px; }
 .why-shift h2 { color: var(--navy); margin-bottom: 20px; }
 .why-shift p { margin-bottom: 16px; font-size: 1.15rem; }
+/* White text for the dark 'Three Priorities' panel. */
+.about-experience .checklist li {
+  color: #fff;
+  text-align: left;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  padding: 12px 10px 12px 35px;
+  border-bottom: 1px solid rgba(255,255,255,.25);
+}
+.about-experience .checklist li strong { color: var(--cyan); font-weight: 700; }
+.about-experience .checklist li::before { border-color: var(--cyan); }
 
-/* =========================================
-   CONTACT PAGE
-========================================= */
-
+/* 10 | CONTACT PAGE */
 .contact-grid {
-    width: 100%;
-    max-width: 1100px;
-
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    align-items: stretch;
-    gap: 25px;
-
-    margin: 0 auto;
-    padding: 50px 20px 70px;
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 25px;
+  margin: 0 auto;
+  padding: 50px 20px 70px;
 }
-
-/* Contact cards */
-
 .contact-card {
-    min-width: 0;
-
-    background: #ffffff;
-    color: var(--text);
-
-    padding: 30px;
-    border-radius: 10px;
-
-    border-top: 5px solid #d1d5db;
-
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  min-width: 0;
+  background: #fff;
+  color: var(--text);
+  padding: 30px;
+  border-radius: 10px;
+  border-top: 5px solid #d1d5db;
+  box-shadow: 0 3px 12px rgba(0,0,0,.08);
 }
-
-/* Featured assessment card */
-
-.contact-featured {
-    border-top-color: var(--cyan);
-}
-
-/* Card headings */
-
-.contact-card h2 {
-    color: var(--navy);
-
-    font-size: 1.5rem;
-    line-height: 1.3;
-
-    margin-bottom: 20px;
-}
-
-.contact-card h3 {
-    color: var(--navy);
-
-    font-size: 1.1rem;
-
-    margin-top: 24px;
-    margin-bottom: 8px;
-}
-
-/* Paragraphs */
-
-.contact-card p {
-    color: var(--muted);
-
-    font-size: 1rem;
-    line-height: 1.7;
-
-    margin-bottom: 18px;
-}
-
-/* Assessment button */
-
+.contact-featured { border-top-color: var(--cyan); }
+.contact-card h2 { color: var(--navy); font-size: 1.5rem; line-height: 1.3; margin-bottom: 20px; }
+.contact-card h3 { color: var(--navy); font-size: 1.1rem; margin-top: 24px; margin-bottom: 8px; }
+.contact-card p { color: var(--muted); font-size: 1rem; line-height: 1.7; margin-bottom: 18px; }
 .contact-card .btn {
-    display: inline-block;
-
-    background: var(--amber);
-    color: var(--navy);
-
-    padding: 14px 24px;
-
-    border-radius: 6px;
-
-    text-decoration: none;
-    text-align: center;
-    font-weight: 700;
-
-    margin-top: 8px;
-    margin-bottom: 18px;
+  display: inline-block;
+  background: var(--amber);
+  color: var(--navy);
+  padding: 14px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 700;
+  margin-top: 8px;
+  margin-bottom: 18px;
 }
-
-.contact-card .btn:hover {
-    background: var(--amber-hover);
-}
-
-/* Small explanatory text */
-
-.contact-card .small {
-    color: #64748b;
-    font-size: 0.9rem;
-
-    margin-bottom: 0;
-}
-
-/* Phone and email links */
-
+.contact-card .btn:hover { background: var(--amber-hover); }
+.contact-card .small { color: #64748b; font-size: .9rem; margin-bottom: 0; }
 .contact-link {
-    display: inline-block;
-
-    color: var(--cyan-dark);
-
-    font-size: 1.15rem;
-    font-weight: 600;
-
-    text-decoration: none;
-    overflow-wrap: anywhere;
+  display: inline-block;
+  color: var(--cyan-dark);
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
 }
+.contact-link:hover { color: var(--navy); text-decoration: underline; }
 
-.contact-link:hover {
-    color: var(--navy);
-    text-decoration: underline;
-}
-
-/* Mobile layout */
-
-@media (max-width: 768px) {
-
-    .contact-grid {
-        grid-template-columns: 1fr;
-
-        gap: 20px;
-        padding: 30px 20px 50px;
-    }
-
-    .contact-card {
-        padding: 25px;
-    }
-
-    .contact-card h2 {
-        font-size: 1.35rem;
-    }
-
-}
-
-/* Small phones */
-
-@media (max-width: 420px) {
-
-    .contact-card {
-        padding: 20px;
-    }
-
-    .contact-card .btn {
-        display: block;
-        width: 100%;
-    }
-
-}
-/* Footer */
+/* 11 | FOOTER */
 footer { background: var(--navy); color: white; text-align: center; padding: 25px; margin-top: 40px; }
 main + footer { margin-top: 0; }
 footer a { color: var(--cyan); }
 
-/* Responsive layout */
+/* 12 | RESPONSIVE LAYOUT & REDUCED MOTION */
 @media (max-width: 768px) {
   nav { flex-direction: column; gap: 16px; padding: 16px; }
   nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 12px 20px; margin: 0; }
   nav a { font-size: .95rem; }
-  .hero { padding: 70px 20px; }
+  .hero { min-height: 500px; padding: 0; }
+  .hero-content { padding: 60px 20px; }
+  .hero-overlay { background: rgba(15,23,42,.82); }
   .content.split { grid-template-columns: 1fr; gap: 24px; }
-  .services-grid, .contact-grid { grid-template-columns: 1fr; }
+  .services-grid, .contact-grid, .partners-grid { grid-template-columns: 1fr; }
+  .partner-card { padding: 1.5rem; }
   .about-container { flex-direction: column; align-items: flex-start; gap: 24px; }
   .about-image img { width: 100%; max-width: 350px; }
+  .contact-grid { gap: 20px; padding: 30px 20px 50px; }
+  .contact-card { padding: 25px; }
+  .contact-card h2 { font-size: 1.35rem; }
 }
 @media (max-width: 420px) {
   nav > a:first-child img { height: auto; max-height: 46px; width: min(277px, 100%); }
@@ -550,98 +408,11 @@ footer a { color: var(--cyan); }
   .actions { flex-direction: column; align-items: stretch; }
   .actions .btn { width: 100%; }
   .contact-card { padding: 20px; }
+  .contact-card .btn { display: block; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .hero-video { display: none; }
   .gallery-card, .btn { transition: none; }
   .gallery-card:hover { transform: none; }
-}
-/* =========================================
-   FIX ABOUT PAGE THREE PRIORITIES
-========================================= */
-
-.about-experience .checklist li {
-    color: #ffffff;
-    text-align: left;
-    font-size: 1.05rem;
-    line-height: 1.7;
-    padding: 12px 10px 12px 35px;
-    border-bottom: 1px solid rgba(255,255,255,0.25);
-}
-
-.about-experience .checklist li strong {
-    color: #38bdf8;
-    font-weight: 700;
-}
-/*Partners*/
-/* Technology Partners */
-
-.partners-section {
-    text-align: center;
-}
-
-.partners-intro {
-    font-size: 1.25rem;
-    margin-bottom: 1rem;
-}
-
-.partners-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem;
-    margin: 2rem 0;
-}
-
-.partner-card {
-    background: #1e293b;
-    border: 1px solid #38bdf8;
-    border-radius: 12px;
-    padding: 2rem;
-    text-align: left;
-    color: #ffffff;
-}
-
-.partner-card h3 {
-    color: #38bdf8;
-    margin-top: 0;
-    margin-bottom: 1rem;
-}
-
-.partner-card p {
-    color: #e2e8f0;
-    line-height: 1.7;
-}
-
-.partners-closing {
-    font-size: 1.15rem;
-    margin-top: 2rem;
-}
-
-/* Mobile layout */
-@media (max-width: 768px) {
-    .partners-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .partner-card {
-        padding: 1.5rem;
-    }
-}
-
-.about-experience .checklist li::before {
-    border-color: #38bdf8;
-}
-/* Reduce spacing above Technology Partners */
-.partners-section {
-    padding-top: 30px;
-    margin-top: 0;
-}
-
-.partners-section .section-title {
-    margin-top: 0;
-    margin-bottom: 12px;
-}
-
-.partners-intro {
-    margin-top: 0;
 }
