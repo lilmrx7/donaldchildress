@@ -29,6 +29,10 @@ body {
   background: var(--page);
   color: var(--text);
   line-height: 1.6;
+     /* Keep footer at bottom of short pages */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 img { max-width: 100%; height: auto; }
 a { overflow-wrap: anywhere; }
@@ -382,10 +386,27 @@ details li { margin-bottom: 8px; }
 }
 .contact-link:hover { color: var(--navy); text-decoration: underline; }
 
-/* 11 | FOOTER */
-footer { background: var(--navy); color: white; text-align: center; padding: 25px; margin-top: 40px; }
-main + footer { margin-top: 0; }
-footer a { color: var(--cyan); }
+/* =========================================
+   11 | FOOTER
+   Keeps footer at bottom of short pages
+   and below content on longer pages.
+========================================= */
+
+main {
+  flex: 1;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 0;
+}
+
+footer a {
+  color: var(--cyan);
+}
 
 /* 12 | RESPONSIVE LAYOUT & REDUCED MOTION */
 @media (max-width: 768px) {
